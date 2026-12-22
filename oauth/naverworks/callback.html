@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+<title>네이버웍스 연결</title>
+<link rel="stylesheet" href="callback.css">
+</head>
+<body>
+<main>
+  <h1 id="title">네이버웍스 연결</h1>
+  <p id="msg">확인 중입니다…</p>
+  <div id="ok" hidden>
+    <ol>
+      <li>아래 <b>복사</b> 버튼을 누릅니다.</li>
+      <li>슬랙에서 <b>유자와의 DM</b>에 붙여넣습니다. 채널에는 올리지 마세요.</li>
+      <li>연결 완료 메시지를 받으면 이 창을 닫습니다.</li>
+    </ol>
+    <textarea id="url" readonly rows="4" aria-label="연결 주소"></textarea>
+    <button id="copy" type="button">복사</button>
+    <p id="copied" role="status"></p>
+    <p class="note">이 코드는 10분 안에 한 번만 쓸 수 있습니다. 시간이 지났다면 유자에게 다시 연결을 요청하세요.</p>
+  </div>
+</main>
+<script src="callback.js"></script>
+</body>
+</html>
